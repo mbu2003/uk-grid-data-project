@@ -1,2 +1,3 @@
 # uk-grid-data-project
 projec.tt.....
+Building a Python + PostgreSQL pipeline ingesting 2 years of half-hourly UK grid data (~35k rows per region)
